@@ -41,11 +41,11 @@ Additional notes:
 -----
 ###Photoshop
 Advantages:
--	Photoshop is an industry standard, used by artists from all fields (game development, marketing, etc.) and that knowledge is transferable when working with sprites. You get the familiarity of the color tools that Photoshop has (color shading, blending, gradients, etc.), many library of custom brushes, and file/layer management (export to gif, png, etc.). With all these amazing tools, it might seem that Photoshop is the undisputed first option however, all of those tools come with a tradeoff. 
+Photoshop is an industry standard, used by artists from all fields (game development, marketing, etc.) and that knowledge is transferable when working with sprites. You get the familiarity of the color tools that Photoshop has (color shading, blending, gradients, etc.), many library of custom brushes, and file/layer management (export to gif, png, etc.). With all these amazing tools, it might seem that Photoshop is the undisputed first option however, all of those tools come with a tradeoff. 
 
 Disadvantages:
--For one, if you don't already have prior knowledge of how to use Photoshop, the learning curve is a bit steeper than picking up a dedicated sprite creator and jumping into sprite creation. In addition, Photoshop as a sprite editor is a lot more memory intensive than other editors; there are a lot of tools in Photoshop that you don't need, so it is more bloated than necessary for a sprite editor. There is also the "small" caveat that Photoshop costs $10/month, whereas other sprite editors could be found for free. 
+For one, if you don't already have prior knowledge of how to use Photoshop, the learning curve is a bit steeper than picking up a dedicated sprite creator and jumping into sprite creation. In addition, Photoshop as a sprite editor is a lot more memory intensive than other editors; there are a lot of tools in Photoshop that you don't need, so it is more bloated than necessary for a sprite editor. There is also the "small" caveat that Photoshop costs $10/month, whereas other sprite editors could be found for free. 
 
 Conclusion: 
--	In the end, whether or not you want to use Photoshop as a sprite comes down to what you value from your editor. If you want something with a lot of customizability and options and you are not worried about getting lost in it's features, Photoshop would be the perfect choice.
+In the end, whether or not you want to use Photoshop as a sprite comes down to what you value from your editor. If you want something with a lot of customizability and options and you are not worried about getting lost in it's features, Photoshop would be the perfect choice.
 

@@ -16,6 +16,8 @@ Advantages:
 - Can save in various image formats and custom format. 
 - Can undo arbitrarily many operations as far as I can tell.
 
-Disadvantages: I can't see any. The UI is not very pretty and pixellated. 
+Disadvantages: 
+
+I can't see any. The UI is not very pretty and pixellated. 
 
 ----

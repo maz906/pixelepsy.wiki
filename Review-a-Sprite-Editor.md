@@ -20,4 +20,21 @@ Disadvantages:
 
 I can't see any. The UI is not very pretty and pixellated. 
 
-----
+-----
+
+###GrafX2:
+Advantages:
+- Very light weight program (only 2MB) and overall performance is very fast (more on performance down at disadvantage). 
+- X and Y coordinate line follows the cursor the whole time, which helps user to draw more precisely.
+- Offers fair amount of features for the size. Single circle button offers two features: Empty circle and Filled circle (as well as rectangles). 
+
+Disadvantages:
+-	Shortcuts do exist, but user must go to help menu to find out what the shortcuts are for each buttons. Would’ve been much better if the shortcuts were printed out on the bottom of the screen where it displays the name of the tool. 
+-	I personally prefer the more modern looking UI. Looks like it’s ported from MS-DOS.
+-	When resizing the window, screen goes completely white for some reason.
+-	While zooming in, the program “freezes” and must wait for the program to stop scrolling. Similar behavior can be found while using the lasso tool.
+
+Additional notes: 
+-	Undo is limited to 20 times and I’m assuming it’s due to performance aspect of the program. This can be both pro and con.
+-	Magnifying mode is either hit or miss depending on the person. Screen divides into two sections where one part shows the original and the other displays the magnified version of the image. 
+

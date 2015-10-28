@@ -25,7 +25,7 @@ I can't see any. The UI is not very pretty and pixellated.
 ###GrafX2:
 Advantages:
 - Very light weight program (only 2MB) and overall performance is very fast (more on performance down at disadvantage). 
-- X and Y coordinate line follows the cursor the whole time, which helps user to draw more precisely.
+- X and Y coordinate line follows the cursor most of the time, which helps user to draw more precisely.
 - Offers fair amount of features for the size. Single circle button offers two features: Empty circle and Filled circle (as well as rectangles). 
 
 Disadvantages:

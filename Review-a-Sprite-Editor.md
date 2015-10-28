@@ -46,12 +46,13 @@ Photoshop is an industry standard, used by artists from all fields (game develop
 -  Intuitive layout for a solid user experience. 
 -  The layer management allows you to create as many layers as you want. You can organize those layers with folders and labels (name and color). 
 - File management allows for an extensive amount of extension supports. 
+- Grids and other smart layout functions that help you move your objects while staying aligned. 
 
 Disadvantages:
 For one, if you don't already have prior knowledge of how to use Photoshop, the learning curve is a bit steeper than picking up a dedicated sprite creator and jumping into sprite creation. In addition, Photoshop as a sprite editor is a lot more memory intensive than other editors; there are a lot of tools in Photoshop that you don't need, so it is more bloated than necessary for a sprite editor. There is also the "small" caveat that Photoshop costs $10/month, whereas other sprite editors could be found for free. 
 - Cost
 - Steep learning curve
-- Lots of other tools you may not need
+- Large (Appx. 1.78 gb) and has lots of other tools you may not need
 
 Conclusion: 
 In the end, whether or not you want to use Photoshop as a sprite comes down to what you value from your editor. If you want something with a lot of customizability and options and you are not worried about getting lost in it's features, Photoshop would be the perfect choice.

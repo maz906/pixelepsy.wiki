@@ -54,6 +54,6 @@ With all these amazing tools, it might seem that Photoshop is the undisputed fir
 - Steep learning curve
 - Large (Appx. 1.78 gb) and has lots of other tools you may not need
 
-##Conclusion: 
+#Conclusion: 
 In the end, whether or not you want to use Photoshop as a sprite comes down to what you value from your editor. If you want something with a lot of customizability and options and you are not worried about getting lost in it's features, Photoshop would be the perfect choice.
 

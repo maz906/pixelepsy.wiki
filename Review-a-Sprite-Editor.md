@@ -63,6 +63,7 @@ GIMP is an open source alternative to Photoshop. Like Photoshop, it has a focus 
 GIMP has two windowing modes: 
 - A single-window mode where the toolbar and dialogs can be docked and separate working images are giving their own tab in the editor
 - A floating-window mode where the different working images, toolbar and dialog are inside resizable windows.
+
 #####Advantages:
 - GIMP is free and open source.
 - GIMP supports brushes which can be exported or imported. The brush engine is powerful and allows customization of brushes.

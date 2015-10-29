@@ -33,4 +33,4 @@ Use a sprite sheet project .ssp extension when saving.
 * Zoom: zoom.
 * Transparent or arbitrary color background when new document.
 * Fill bucket.
-* Onion skinning
+* Onion skinning. 

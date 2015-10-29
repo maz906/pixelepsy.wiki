@@ -57,3 +57,21 @@ With all these amazing tools, it might seem that Photoshop is the undisputed fir
 #####Conclusion: 
 In the end, whether or not you want to use Photoshop as a sprite comes down to what you value from your editor. If you want something with a lot of customizability and options and you are not worried about getting lost in it's features, Photoshop would be the perfect choice.
 
+-----
+###GIMP
+GIMP is an open source alternative to Photoshop. Like Photoshop, it has a focus on general image editing.
+GIMP has two windowing modes: 
+- A single-window mode where the toolbar and dialogs can be docked and separate working images are giving their own tab in the editor
+- A floating-window mode where the different working images, toolbar and dialog are inside resizable windows.
+#####Advantages:
+- GIMP is free and open source.
+- GIMP supports brushes which can be exported or imported. The brush engine is powerful and allows customization of brushes.
+- GIMP has floating dialogs which can be docked. These dialogs include things like a brush picker, layer window, and history.
+- GIMP is scriptable and plugins are available.
+- GIMP does have a playback dialog which previews the animation.
+- A customizable grid can be displayed.
+- Multiple views can look into a single file. Each view can have its own zoom, position and behavior (snapping, grid, etc).
+
+#####Disadvantages:
+- There isn't a concept of frames in GIMP. Animation is done by placing each "frame" on its own layer.
+- Like Photoshop, GIMP can be overwhelming to a new user.
